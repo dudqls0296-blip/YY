@@ -1,6 +1,9 @@
-# ASHEN THRONE — Graduation Showcase (V3)
+# ASHEN THRONE — Graduation Showcase
 
-`발표_시작.bat` 또는 `index.html`로 실행 (Chrome / Edge 권장, 인터넷 없이도 동작).
+- **최종 발표 (V4, 2026-12-09)**: 도메인 루트 `index.html` = `v4/index.html` (같은 화면, `<base href="v4/">`). 로컬은 `발표_시작_최종.bat`.
+- **예심 발표 (V3, 2026-10-22)**: `v3.html` — 로컬은 `발표_시작.bat`.
+
+(Chrome / Edge 권장)
 
 ## 조작
 → / ← 장면 이동 (클리커 가능) · ↑ ↓ 항목 이동 · Enter 선택 · M 장면 선택 · Esc 타이틀 · S 사운드 · F 전체 화면
